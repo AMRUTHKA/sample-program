@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amruth KA | Portfolio</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Poppins',sans-serif;
+        }
+
+        body{
+            background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+            color:white;
+            scroll-behavior:smooth;
+        }
+
+        header{
+            text-align:center;
+            padding:80px 20px;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        header h1{
+            font-size:48px;
+            font-weight:700;
+        }
+        .profile-pic{
+            width:180px;
+            height:180px;
+            border-radius:50%;
+            object-fit:cover;
+            border:5px solid #00e0ff;
+            margin-bottom:20px;
+            animation: float 3s ease-in-out infinite;
+            box-shadow:0 0 25px rgba(0,224,255,0.6);
+        }
+
+        @keyframes float{
+            0%{transform:translateY(0px);}
+            50%{transform:translateY(-10px);}
+            100%{transform:translateY(0px);}
+        }
+
+        header p{
+            margin-top:10px;
+            font-size:18px;
+            color:#ccc;
+        }
+
+        .links a{
+            color:#00e0ff;
+            text-decoration:none;
+            margin:0 10px;
+        }
+
+        section{
+            padding:60px 10%;
+        }
+
+        h2{
+            font-size:32px;
+            margin-bottom:20px;
+            border-left:5px solid #00e0ff;
+            padding-left:10px;
+        }
+
+        .card{
+            background:rgba(255,255,255,0.08);
+            padding:20px;
+            margin:15px 0;
+            border-radius:12px;
+            backdrop-filter:blur(10px);
+            transition:0.4s;
+        }
+
+        .card:hover{
+            transform:translateY(-10px);
+            box-shadow:0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .skills span{
+            display:inline-block;
+            background:#00e0ff;
+            color:black;
+            padding:6px 12px;
+            margin:6px;
+            border-radius:20px;
+            font-size:14px;
+        }
+
+        footer{
+            text-align:center;
+            padding:30px;
+            background:#111;
+            margin-top:40px;
+        }
+
+        @keyframes fadeIn{
+            from{opacity:0; transform:translateY(-20px);}
+            to{opacity:1; transform:translateY(0);}
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <img src=amr.jpg alt="Amruth KA" class="profile-pic">
+    <h1>Amruth KA</h1>
+    <p>Full-Stack Developer | AI Researcher | Generative AI Enthusiast</p>
+    <div class="links">
+        <a href="https://github.com/amruthcreator" target="_blank">GitHub</a> |
+        <a href="https://linkedin.com/in/amruth" target="_blank">LinkedIn</a> |
+        <a href="mailto:kaamruth0@gmail.com">Email</a>
+    </div>
+    <p>Kolar, Karnataka, India | 9632827636</p>
+</header>
+
+<section>
+    <h2>Summary</h2>
+    <div class="card">
+        Full-Stack Developer and AI Researcher specializing in Generative AI, Deep Learning,
+        scalable backend systems and production-ready AI applications using Python, FastAPI, and LLMs.
+        Published AI research in drug discovery and active technical leader at COPS CBIT.
+    </div>
+</section>
+
+<section>
+    <h2>Education</h2>
+    <div class="card">
+        <strong>B.E. Computer Science</strong><br>
+        C Byregowda Institute of Technology (2023–2027)<br>
+        Member – Club of Programmers (COPS CBIT)<br><br>
+        Coursework: DSA, ML, DL, DBMS
+    </div>
+</section>
+
+<section>
+    <h2>Technical Skills</h2>
+    <div class="skills">
+        <span>Python</span><span>Java</span><span>JavaScript</span><span>SQL</span>
+        <span>TensorFlow</span><span>PyTorch</span><span>FastAPI</span>
+        <span>React</span><span>PostgreSQL</span><span>MongoDB</span>
+        <span>Docker</span><span>GCP</span><span>LLMs</span>
+        <span>Generative AI</span><span>RAG</span>
+    </div>
+</section>
+
+<section>
+    <h2>Projects</h2>
+
+    <div class="card">
+        <strong>VIKRANTA – Tourist Guardian Platform (2025)</strong><br>
+        Built full-stack AI-powered safety platform using React, Flask, PostgreSQL & Docker.
+        Integrated geospatial AI scoring, SOS alerts with Twilio, Gemini AI cultural guide,
+        and deployed on Railway.
+    </div>
+
+    <div class="card">
+        <strong>Python AI Chatbot (2025)</strong><br>
+        Developed real-time chatbot using FastAPI & WebSockets.
+        Integrated OpenAI GPT-3.5 and DALL-E APIs.
+        Deployed on Render.
+    </div>
+
+    <div class="card">
+        <strong>Crop Yield Predictor (2025)</strong><br>
+        Built ML regression models for agricultural yield forecasting using Scikit-learn.
+    </div>
+
+    <div class="card">
+        <strong>Image Classifier – CNN</strong><br>
+        Implemented deep CNN models using TensorFlow & Keras with transfer learning.
+    </div>
+
+</section>
+
+<section>
+    <h2>Research & Publications</h2>
+    <div class="card">
+        Published research at NCRTEST-2025 on AI applications in drug discovery
+        focusing on deep learning for molecular property prediction.
+    </div>
+</section>
+
+<section>
+    <h2>Leadership</h2>
+    <div class="card">
+        Member – COPS CBIT<br>
+        Organized workshops & hackathons for 200+ students.<br>
+        Mentored juniors in Full-Stack & AI development.
+    </div>
+</section>
+
+<footer>
+    © 2026 Amruth KA | Built with Passion for AI 🚀
+</footer>
+
+</body>
+</html>
